@@ -1,27 +1,29 @@
-## Summary
+## Description
 
-<!-- What does this pull request change, and why? -->
+Briefly describe the changes made.
 
-## Related issue
+## Type of change
 
-<!-- Closes #123, if applicable. -->
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Documentation update
+- [ ] Code refactoring
+- [ ] Other
 
 ## Changes made
 
-- 
+-
+-
 
-## Validation performed
+## Testing
 
-- [ ] `npm run typecheck`
-- [ ] `npm run build`
-- [ ] Manually tested the affected flow in a browser
-- [ ] For simulator changes, checked expected repository state and edge cases
-- [ ] Updated documentation or curriculum where needed
+- [ ] Available TypeScript checks passed.
+- [ ] Build completed successfully.
+- [ ] Relevant functionality was tested.
 
-## Screenshots / recordings
+## Checklist
 
-<!-- Add before/after visuals for meaningful UI changes. -->
-
-## Known limitations or follow-up work
-
-<!-- Mention anything that remains incomplete. -->
+- [ ] My changes follow the project's coding conventions.
+- [ ] I have reviewed my changes.
+- [ ] I have not included secrets or sensitive information.
+- [ ] Documentation has been updated where necessary.

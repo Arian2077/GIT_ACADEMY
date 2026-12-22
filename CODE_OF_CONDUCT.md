@@ -1,45 +1,39 @@
 # Code of Conduct
 
-## Our commitment
+## Our Pledge
 
-We are committed to providing a welcoming, respectful, and harassment-free environment for everyone who participates in GitHub Zero to Pro, whether they contribute code, documentation, feedback, issue reports, or ideas.
+We are committed to making participation in GIT_ACADEMY a respectful and welcoming experience for everyone, regardless of background, experience level, identity, or personal characteristics.
 
-## Expected behavior
+## Expected Behavior
 
 Examples of behavior that contributes to a positive environment include:
 
-- Being respectful, considerate, and constructive.
-- Assuming good intent while remaining open to feedback.
-- Discussing ideas and technical decisions rather than attacking people.
-- Giving and accepting actionable feedback gracefully.
-- Respecting different experience levels, backgrounds, and communication styles.
-- Keeping project discussions focused, relevant, and professional.
+- Being respectful and considerate.
+- Giving and accepting constructive feedback.
+- Focusing on what is best for the project and its community.
+- Communicating professionally and empathetically.
+- Respecting differing opinions and experiences.
 
-## Unacceptable behavior
+## Unacceptable Behavior
 
-Examples of unacceptable behavior include:
-
-- Harassment, threats, intimidation, or discriminatory language.
-- Personal attacks, insults, or deliberate humiliation.
-- Publishing another person's private information without permission.
-- Sexualized language or imagery in project spaces.
-- Trolling, sustained disruption, or intentionally derailing discussions.
-- Any other conduct that would reasonably make participation unsafe or hostile.
+Unacceptable behavior includes harassment, personal attacks, discrimination, intimidation, deliberate disruption, and publishing another person's private information without permission.
 
 ## Scope
 
-This Code of Conduct applies to project spaces, including GitHub issues, pull requests, discussions, code reviews, and other spaces where someone is representing or participating in the project.
+This Code of Conduct applies to project spaces, including repository discussions, Issues, Pull Requests, and other community spaces when someone is representing GIT_ACADEMY.
 
 ## Reporting
 
-If you experience or witness unacceptable behavior, contact the project maintainer privately through the contact method available on the maintainer's GitHub profile. Do not include sensitive personal information in a public issue. Reports will be reviewed as promptly and fairly as possible.
+Please report conduct that violates this policy privately to the repository maintainer through the contact information on the maintainer's GitHub profile. Do not post sensitive personal information in public Issues.
+
+The maintainer is responsible for reviewing reports and deciding on appropriate, proportionate action.
 
 ## Enforcement
 
-The project maintainer is responsible for clarifying and enforcing this Code of Conduct. Depending on the severity and context, responses may include a warning, removal of content, temporary restriction from project spaces, or permanent exclusion from project participation.
-
-The maintainer will make reasonable efforts to respect the privacy and safety of people who report incidents. Enforcement decisions should be proportionate to the behavior and applied consistently.
+The maintainer may remove, edit, or reject comments, commits, code, Issues, and other contributions that violate this Code of Conduct. Repeated or serious violations may result in temporary or permanent exclusion from project spaces.
 
 ## Attribution
 
-This policy is adapted from the principles and structure of the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1. It is maintained for the GitHub Zero to Pro project.
+This document is adapted from the Contributor Covenant, version 2.1:
+
+https://www.contributor-covenant.org/version/2/1/code_of_conduct/
