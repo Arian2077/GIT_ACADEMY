@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem in the application.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve GitHub Zero to Pro. Please do not include passwords, tokens, private backups, or personal data."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the problem clearly.
+      placeholder: I expected ... but ... happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact steps, lesson, or simulated commands.
+      placeholder: |
+        1. Open ...
+        2. Navigate to ...
+        3. Run ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Application version or commit
+      placeholder: "1.0.0 or commit SHA"
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: "Chrome 131 on Windows 11"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, logs, or additional context
+      description: Remove private information before attaching anything.

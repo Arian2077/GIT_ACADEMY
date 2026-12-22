@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement or a new learning experience.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the learner problem first. Ideas that improve clarity, correctness, and hands-on practice are especially welcome."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      placeholder: As a learner, I find it difficult to ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain the behavior or learning experience you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context or examples
